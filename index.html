@@ -1,106 +1,237 @@
 <!DOCTYPE html>
-<title>Servis Pompa Air & Bor Sumur Cibubur | ASSYFFA PUMP SERVICE</title>
-<meta name="description" content="Jasa servis pompa air mati, instalasi pipa, dan pengeboran sumur bor terpercaya di Cibubur, Cileungsi, & Depok. Teknisi berpengalaman & bergaransi. Hubungi 0895-1057-8714.">
-<meta name="keywords" content="servis pompa air cibubur, bor sumur cibubur, tukang pompa air depok, instalasi tandon air, Assyffa pump service">
-<meta name="author" content="ASSYFFA PUMP SERVICE">
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASSYFFA PUMP SERVICE - Jasa Servis Pompa Air & Bor Sumur 24 Jam</title>
+    <meta name="description" content="Jasa servis pompa air panggilan 24 jam, gulung dinamo, bor sumur, pemasangan filter air & instalasi pipa area Cibubur, Jatisari, Nagrak, dan Bekasi.">
+    <style>
+        :root {
+            --primary: #0056b3;
+            --secondary: #00a8e8;
+            --light-bg: #f0f8ff;
+            --dark: #1a252f;
+            --white: #ffffff;
+            --wa-green: #25d366;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: var(--light-bg);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--white);
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.3rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+        .btn-wa-top {
+            background-color: var(--wa-green);
+            color: var(--white);
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+        .hero {
+            background: linear-gradient(rgba(0, 86, 179, 0.88), rgba(0, 168, 232, 0.88)), url('https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80') center/cover;
+            color: var(--white);
+            text-align: center;
+            padding: 60px 20px;
+        }
+        .hero h1 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 650px;
+            margin: 0 auto 25px;
+        }
+        .btn-cta {
+            display: inline-block;
+            background-color: var(--wa-green);
+            color: var(--white);
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .section-title {
+            text-align: center;
+            color: var(--primary);
+            font-size: 1.7rem;
+            margin-bottom: 30px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+            border-top: 4px solid var(--secondary);
+        }
+        .card h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        .features {
+            background-color: var(--white);
+            padding: 40px 20px;
+        }
+        .feature-item {
+            background: var(--light-bg);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .feature-item h4 {
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+        .contact-box {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--white);
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 15px;
+            margin-top: 20px;
+        }
+        .contact-box h2 {
+            margin-bottom: 10px;
+        }
+        .contact-box p {
+            margin-bottom: 20px;
+        }
+        footer {
+            background-color: var(--dark);
+            color: var(--white);
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+        .floating-wa {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--wa-green);
+            color: var(--white);
+            padding: 12px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            z-index: 999;
+        }
+    </style>
+</head>
+<body>
 
-<!-- Open Graph untuk WhatsApp/Facebook -->
-<meta property="og:title" content="Servis Pompa Air & Bor Sumur Cibubur | ASSYFFA PUMP SERVICE">
-<meta property="og:description" content="Solusi air bersih terbaik. Servis pompa, bor sumur, dan instalasi pipa. Respon cepat!">
-<meta property="og:image" content="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1200&q=80"> <!-- Gambar Placeholder -->
-<meta property="og:url" content="https://www.assyffapumpservice.com">
-<meta property="og:type" content="website">
+    <header>
+        <div class="logo">ASSYFFA PUMP SERVICE</div>
+        <a href="https://wa.me/6289510578714?text=Halo%20Assyffa%20Pump%20Service,%20saya%20butuh%20bantuan%20servis%20pompa%20air" class="btn-wa-top">Chat WhatsApp</a>
+    </header>
 
-<!-- Google Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <section class="hero">
+        <h1>Solusi Servis Pompa Air & Bor Sumur Panggilan 24 Jam</h1>
+        <p>Melayani perbaikan segala jenis mesin pompa air, gulung dinamo, pengeboran sumur baru/dalam, pemasangan filter air, dan instalasi pipa area Cibubur, Jatisari, Nagrak & Bekasi.</p>
+        <a href="https://wa.me/6289510578714?text=Halo%20Assyffa%20Pump%20Service,%20saya%20ingin%20konsultasi%20servis%20pompa%20air" class="btn-cta">Hubungi Teknisi Sekarang</a>
+    </section>
 
-<!-- Font Awesome untuk Ikon -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <section class="container">
+        <h2 class="section-title">Layanan Kami</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Servis Pompa Air</h3>
+                <p>Perbaikan pompa mati total, mesin mendengung, air tidak keluar/kecil, bocor, dan penggantian sparepart berbagai merek (Sanyo, Shimizu, Wasser, Grundfos, dll).</p>
+            </div>
+            <div class="card">
+                <h3>Gulung Dinamo</h3>
+                <p>Jasa gulung ulang kumparan dinamo pompa air 1 phase maupun 3 phase menggunakan kawat tembaga murni berkualitas tinggi agar awet dan bertenaga.</p>
+            </div>
+            <div class="card">
+                <h3>Jasa Bor Sumur</h3>
+                <p>Pembuatan sumur bor standar maupun sumur dalam (jet pump / submersible) untuk mendapatkan sumber air tanah yang bersih dan melimpah.</p>
+            </div>
+            <div class="card">
+                <h3>Pemasangan Filter Air</h3>
+                <p>Instalasi dan penggantian media tabung filter air untuk mengatasi masalah air keruh, kuning, berbau, atau mengandung zat besi tinggi.</p>
+            </div>
+            <div class="card">
+                <h3>Instalasi Pipa & Toren</h3>
+                <p>Pemasangan jalur pipa air bersih baru, perbaikan pipa bocor, pemasangan radar otomatis, serta instalasi tangki/toren air rumah tangga maupun ruko.</p>
+            </div>
+            <div class="card">
+                <h3>Servis Jet Pump & Submersible</h3>
+                <p>Penanganan khusus pompa dorong, jet pump, hingga pompa satelit (submersible) lengkap dengan bongkar pasang pipa hisap dalam.</p>
+            </div>
+        </div>
+    </section>
 
-<style>
-    :root {
-        --primary: #0056b3; /* Biru Tua Profesional */
-        --secondary: #ff9800; /* Oranye Aksen */
-        --dark: #333;
-        --light: #f4f4f4;
-        --white: #fff;
-    }
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Keunggulan Assyffa Pump Service</h2>
+            <div class="grid">
+                <div class="feature-item">
+                    <h4>Siaga 24 Jam</h4>
+                    <p>Siap dipanggil kapan saja saat kebutuhan air darurat di rumah Anda terganggu.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>Teknisi Berpengalaman</h4>
+                    <p>Dikerjakan langsung oleh tenaga ahli yang teliti, rapi, dan cepat mendeteksi kerusakan.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>Bergaransi</h4>
+                    <p>Setiap pekerjaan servis dan penggantian suku cadang dilengkapi garansi resmi dari kami.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>Harga Transparan</h4>
+                    <p>Estimasi biaya dijelaskan di awal sebelum pengerjaan dilakukan, tanpa biaya tersembunyi.</p>
+                </div>
+            </div>
 
-    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
-    
-    body { line-height: 1.6; color: var(--dark); background-color: var(--white); }
-    
-    a { text-decoration: none; color: inherit; }
-    
-    /* Header & Nav */
-    header { background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
-    .container { max-width: 1100px; margin: auto; padding: 0 20px; }
-    nav { display: flex; justify-content: space-between; align-items: center; height: 70px; }
-    .logo { font-size: 1.5rem; font-weight: 700; color: var(--primary); }
-    .logo span { color: var(--secondary); }
-    .nav-links a { margin-left: 20px; font-weight: 500; transition: 0.3s; }
-    .nav-links a:hover { color: var(--secondary); }
-    .btn-cta { background: var(--secondary); color: var(--white); padding: 10px 20px; border-radius: 5px; font-weight: 600; transition: 0.3s; }
-    .btn-cta:hover { background: #e68900; transform: translateY(-2px); }
+            <div class="contact-box">
+                <h2>Butuh Bantuan Segera?</h2>
+                <p>Area Layanan: Cibubur, Jatisari, Nagrak, Gunung Putri, Cileungsi, dan Sekitarnya.<br>WhatsApp / Telepon: <strong>0895-1057-8714</strong></p>
+                <a href="https://wa.me/6289510578714?text=Halo%20Assyffa%20Pump%20Service,%20lokasi%20saya%20di..." class="btn-cta">Chat via WhatsApp (0895-1057-8714)</a>
+            </div>
+        </div>
+    </section>
 
-    /* Hero Section */
-    .hero { 
-        background: linear-gradient(rgba(0, 86, 179, 0.8), rgba(0, 40, 90, 0.8)), url('https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
-        background-size: cover; background-position: center; 
-        height: 80vh; display: flex; align-items: center; text-align: center; color: var(--white); 
-    }
-    .hero-content h1 { font-size: 3rem; margin-bottom: 20px; line-height: 1.2; }
-    .hero-content p { font-size: 1.2rem; margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto; }
+    <footer>
+        <p>&copy; 2026 ASSYFFA PUMP SERVICE. Spesialis Servis Pompa Air & Bor Sumur Profesional.</p>
+    </footer>
 
-    /* Services */
-    .section { padding: 80px 0; }
-    .bg-light { background: var(--light); }
-    .section-title { text-align: center; margin-bottom: 50px; }
-    .section-title h2 { font-size: 2.2rem; color: var(--primary); margin-bottom: 10px; }
-    .section-title p { color: #666; }
-    
-    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
-    .service-card { background: var(--white); padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); text-align: center; transition: 0.3s; border-bottom: 4px solid transparent; }
-    .service-card:hover { transform: translateY(-10px); border-bottom: 4px solid var(--secondary); }
-    .service-card i { font-size: 3rem; color: var(--primary); margin-bottom: 20px; }
-    .service-card h3 { margin-bottom: 15px; }
+    <a href="https://wa.me/6289510578714?text=Halo%20Assyffa%20Pump%20Service,%20saya%20mau%20tanya%20servis%20pompa" class="floating-wa">💬 WA: 0895-1057-8714</a>
 
-    /* Projects / Gallery (Using User Images) */
-    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
-    .project-card { background: var(--white); border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
-    .project-img { height: 250px; overflow: hidden; position: relative; }
-    .project-img img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
-    .project-card:hover .project-img img { transform: scale(1.1); }
-    .project-info { padding: 20px; }
-    .project-tag { background: var(--secondary); color: white; padding: 5px 10px; font-size: 0.8rem; border-radius: 3px; display: inline-block; margin-bottom: 10px; }
-    
-    /* Why Choose Us */
-    .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; text-align: center; }
-    .feature-item i { color: var(--secondary); font-size: 2rem; margin-bottom: 15px; }
-
-    /* Contact Section */
-    .contact-wrapper { display: flex; flex-wrap: wrap; gap: 40px; }
-    .contact-info, .contact-form { flex: 1; min-width: 300px; }
-    .info-item { display: flex; align-items: center; margin-bottom: 20px; }
-    .info-item i { width: 40px; height: 40px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 15px; }
-    
-    form input, form textarea { width: 100%; padding: 15px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px; }
-    form button { width: 100%; padding: 15px; background: var(--primary); color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 1rem; font-weight: 600; }
-    form button:hover { background: #004494; }
-
-    /* Footer */
-    footer { background: #1a1a1a; color: #ccc; padding: 50px 0 20px; text-align: center; }
-    .footer-content { margin-bottom: 30px; }
-    .socials a { color: white; margin: 0 10px; font-size: 1.2rem; }
-
-    /* Floating WA Button */
-    .float-wa { position: fixed; bottom: 30px; right: 30px; background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); z-index: 1000; transition: 0.3s; }
-    .float-wa:hover { transform: scale(1.1); }
-
-    /* Mobile Responsive */
-    @media (max-width: 768px) {
-        .hero-content h1 { font-size: 2rem; }
-        .nav-links { display: none; } /* Simplified for this demo */
-        .logo { font-size: 1.2rem; }
-    }
-</style>https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1200&q=80https://www.assyifateknik.comhttps://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swaphttps://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css
+</body>
+</html>
